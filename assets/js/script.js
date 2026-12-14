@@ -533,7 +533,7 @@ iRetour.src = sImgFile + "x.png"
     // MUSIQUE
 
 let sfxMusique = new Audio()
-sfxMusique.src = sMusicFile + "musique.wav"
+sfxMusique.src = sMusicFile + "musique.mp3"
 sfxMusique.loop = true  // Non-vu en classe, permet de relancer la musique quand la lecture du fichier audio est finie
 sfxMusique.volume = nVolumeMusic   // Non-vu en classe, permet d'ajuster le volume (pretty self-explanatory)
 
