@@ -1,0 +1,15 @@
+body{
+    background-image: linear-gradient(rgb(0, 0, 0, 0.6)), url(media/img/body-background.png); /* Le CSS est hors du assets pour avoir l'url */
+    background-size: cover
+}
+canvas{
+    border: 2px dashed rgb(255, 255, 255);
+    display: block;
+    margin: 20px auto;
+    height: 900px;
+    width: 1820px
+}
+h1{
+    text-align: center;
+    color: white;
+}
